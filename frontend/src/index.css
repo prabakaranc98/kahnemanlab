@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #0a0a0f;
+    color: #e2e2f0;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #111118;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a3e;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a5e;
+  }
+}
+
+@layer components {
+  .klab-panel {
+    @apply bg-klab-surface border border-klab-border;
+  }
+
+  .klab-badge {
+    @apply px-2 py-0.5 text-xs font-medium rounded-sm;
+  }
+
+  .klab-input {
+    @apply bg-klab-muted border border-klab-border text-klab-text text-sm px-3 py-2 outline-none focus:border-klab-blue/50 transition-colors;
+  }
+
+  .klab-btn {
+    @apply px-4 py-2 text-sm font-medium transition-colors cursor-pointer border;
+  }
+
+  .klab-btn-primary {
+    @apply klab-btn bg-klab-blue/20 border-klab-blue/40 text-klab-blue hover:bg-klab-blue/30;
+  }
+
+  .klab-btn-ghost {
+    @apply klab-btn bg-transparent border-klab-border text-klab-subtle hover:text-klab-text hover:border-klab-muted;
+  }
+}
